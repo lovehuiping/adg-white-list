@@ -43,4 +43,5 @@
 @@||ksyun.com^
 @@||apd-pcdnwxlogin.teg.tencent-cloud.net^
 @@||hm.baidu.com^
+@@||api.installer.xiaomi.com^
 
